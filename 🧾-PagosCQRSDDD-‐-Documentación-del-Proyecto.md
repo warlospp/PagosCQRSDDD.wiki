@@ -1,4 +1,3 @@
-🧾 PagosCQRSDDD - Documentación del Proyecto
 📌 Descripción General
 PagosCQRSDDD es una solución desarrollada en .NET que implementa los patrones CQRS (Command Query Responsibility Segregation) y DDD (Domain-Driven Design) para la gestión de pagos. Su objetivo es demostrar una arquitectura limpia y escalable para sistemas transaccionales modernos, desacoplando las operaciones de lectura y escritura.
 
