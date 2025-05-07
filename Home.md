@@ -15,30 +15,24 @@ API: Exposición de endpoints HTTP a través de ASP.NET Core.
 
 📂 Estructura de Carpetas
 
-PagosCQRSDDD/
-  Pagos.Domain/
-    Entidades, Agregados, Reglas de Negocio
-  Pagos.Application/
-    Comandos, Queries, Handlers, Interfaces
-  Pagos.Infrastructure/
-    Repositorios SQL y MongoDB, Configuraciones
-  Pagos.API/
-    Controladores, Configuraciones, Program.cs
+* PagosCQRSDDD/
+*   Pagos.Domain/
+*     Entidades, Agregados, Reglas de Negocio
+*   Pagos.Application/
+*     Comandos, Queries, Handlers, Interfaces
+*   Pagos.Infrastructure/
+*     Repositorios SQL y MongoDB, Configuraciones
+*   Pagos.API/
+*     Controladores, Configuraciones, Program.cs
 
 📦 Tecnologías Utilizadas
-.NET 8
-
-C#
-
-Entity Framework Core (para SQL Server)
-
-MongoDB (para proyecciones de lectura)
-
-MediatR (para manejo de CQRS)
-
-AutoMapper
-
-ASP.NET Core Web API
+* .NET 8
+* C#
+* Entity Framework Core (para SQL Server)
+* MongoDB (para proyecciones de lectura)
+* MediatR (para manejo de CQRS)
+* AutoMapper
+* ASP.NET Core Web API
 
 🧪 Ejecución Local
 Clona el repositorio:
