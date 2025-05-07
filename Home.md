@@ -14,9 +14,7 @@ Infrastructure: Implementa la persistencia (SQL Server y MongoDB), acceso a dato
 API: Exposición de endpoints HTTP a través de ASP.NET Core.
 
 📂 Estructura de Carpetas
-pgsql
-Copiar
-Editar
+
 PagosCQRSDDD/
 ├── Pagos.Domain/
 │   └── Entidades, Agregados, Reglas de Negocio
@@ -26,6 +24,7 @@ PagosCQRSDDD/
 │   └── Repositorios SQL y MongoDB, Configuraciones
 ├── Pagos.API/
 │   └── Controladores, Configuraciones, Program.cs
+
 📦 Tecnologías Utilizadas
 .NET 8
 
@@ -44,23 +43,14 @@ ASP.NET Core Web API
 🧪 Ejecución Local
 Clona el repositorio:
 
-bash
-Copiar
-Editar
 git clone https://github.com/warlospp/PagosCQRSDDD.git
 Configura el archivo appsettings.json con tus cadenas de conexión para SQL Server y MongoDB.
 
 Ejecuta las migraciones (si usas SQL Server):
 
-bash
-Copiar
-Editar
 dotnet ef database update --project Pagos.Infrastructure
 Inicia el proyecto:
 
-bash
-Copiar
-Editar
 dotnet run --project Pagos.API
 🔄 Operaciones Implementadas
 📥 Comandos (Commands)
@@ -80,9 +70,7 @@ MongoDB se usa como fuente de lectura (read model) para desacoplar las operacion
 
 Configuración en appsettings.json:
 
-json
-Copiar
-Editar
+
 "MongoDbSettings": {
   "ConnectionString": "mongodb+srv://user:password@cluster.mongodb.net/?retryWrites=true",
   "DatabaseName": "bddprodserv",
@@ -90,9 +78,6 @@ Editar
 }
 📚 Ejemplo de Uso
 Crear un Pago (POST /api/pagos)
-json
-Copiar
-Editar
 {
   "clienteId": 1,
   "monto": 150.00,
