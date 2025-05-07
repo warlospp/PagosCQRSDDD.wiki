@@ -16,14 +16,14 @@ API: Exposición de endpoints HTTP a través de ASP.NET Core.
 📂 Estructura de Carpetas
 
 PagosCQRSDDD/
-├── Pagos.Domain/
-│   └── Entidades, Agregados, Reglas de Negocio
-├── Pagos.Application/
-│   └── Comandos, Queries, Handlers, Interfaces
-├── Pagos.Infrastructure/
-│   └── Repositorios SQL y MongoDB, Configuraciones
-├── Pagos.API/
-│   └── Controladores, Configuraciones, Program.cs
+  Pagos.Domain/
+    Entidades, Agregados, Reglas de Negocio
+  Pagos.Application/
+    Comandos, Queries, Handlers, Interfaces
+  Pagos.Infrastructure/
+    Repositorios SQL y MongoDB, Configuraciones
+  Pagos.API/
+    Controladores, Configuraciones, Program.cs
 
 📦 Tecnologías Utilizadas
 .NET 8
